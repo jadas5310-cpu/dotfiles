@@ -1,0 +1,6 @@
+[Unit]
+Description=Daily Kernel Log Error Check
+
+[Service]
+Type=oneshot
+ExecStart=%h/scripts/klog_check.sh
